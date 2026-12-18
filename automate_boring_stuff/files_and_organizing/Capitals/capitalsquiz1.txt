@@ -1,0 +1,332 @@
+Name:
+
+Date:
+
+Period:
+
+                    African Countries and Capitals Quiz (Var1)
+
+1. What is the capital of Ethiopia?
+    A. Gaborone
+    B. Addis Ababa
+    C. Bangui
+    D. Kampala
+
+2. What is the capital of Senegal?
+    A. Rabat
+    B. Niamey
+    C. Dakar
+    D. Victoria
+
+3. What is the capital of Uganda?
+    A. Kinshasa
+    B. Kampala
+    C. Khartoum
+    D. Pretoria
+
+4. What is the capital of Namibia?
+    A. Brazzaville
+    B. Kigali
+    C. Windhoek
+    D. Moroni
+
+5. What is the capital of Madagascar?
+    A. Kinshasa
+    B. Bamako
+    C. Antananarivo
+    D. Windhoek
+
+6. What is the capital of Eswatini?
+    A. Dakar
+    B. Mbabane
+    C. Luanda
+    D. Brazzaville
+
+7. What is the capital of Zambia?
+    A. Banjul
+    B. Lusaka
+    C. N'Djamena
+    D. Pretoria
+
+8. What is the capital of Congo, Republic of the?
+    A. Maseru
+    B. Djibouti
+    C. Brazzaville
+    D. N'Djamena
+
+9. What is the capital of Burundi?
+    A. Nouakchott
+    B. Accra
+    C. Djibouti
+    D. Gitega
+
+10. What is the capital of Botswana?
+    A. Gaborone
+    B. Addis Ababa
+    C. Niamey
+    D. Luanda
+
+11. What is the capital of South Sudan?
+    A. Juba
+    B. Harare
+    C. Asmara
+    D. Bissau
+
+12. What is the capital of South Africa?
+    A. Pretoria
+    B. Gitega
+    C. Luanda
+    D. Yaounde
+
+13. What is the capital of Liberia?
+    A. Monrovia
+    B. Kampala
+    C. Lomé
+    D. Yaounde
+
+14. What is the capital of Somalia?
+    A. Lusaka
+    B. Accra
+    C. Mogadishu
+    D. Mbabane
+
+15. What is the capital of Benin?
+    A. Algiers
+    B. Porto-Novo
+    C. Pretoria
+    D. Victoria
+
+16. What is the capital of Lesotho?
+    A. Niamey
+    B. Addis Ababa
+    C. Maseru
+    D. Kigali
+
+17. What is the capital of Algeria?
+    A. Kampala
+    B. Algiers
+    C. Praia
+    D. Maputo
+
+18. What is the capital of Cameroon?
+    A. Yaounde
+    B. Maseru
+    C. Victoria
+    D. Monrovia
+
+19. What is the capital of Congo, Democratic Republic of the?
+    A. Tunis
+    B. Bangui
+    C. Ouagadougou
+    D. Kinshasa
+
+20. What is the capital of Mauritius?
+    A. Mogadishu
+    B. Asmara
+    C. Port Louis
+    D. Bissau
+
+21. What is the capital of Kenya?
+    A. Maputo
+    B. Windhoek
+    C. Nairobi
+    D. Pretoria
+
+22. What is the capital of Sierra Leone?
+    A. Freetown
+    B. Libreville
+    C. N'Djamena
+    D. Moroni
+
+23. What is the capital of Central African Republic?
+    A. Mbabane
+    B. Antananarivo
+    C. Monrovia
+    D. Bangui
+
+24. What is the capital of Mali?
+    A. Dakar
+    B. N'Djamena
+    C. Djibouti
+    D. Bamako
+
+25. What is the capital of Angola?
+    A. Bangui
+    B. Luanda
+    C. Dodoma
+    D. Monrovia
+
+26. What is the capital of Morocco?
+    A. Abuja
+    B. Rabat
+    C. Lilongwe
+    D. Conakry
+
+27. What is the capital of Equatorial Guinea?
+    A. Ciudad de la Paz
+    B. São Tomé
+    C. Nouakchott
+    D. Accra
+
+28. What is the capital of Egypt?
+    A. Cairo
+    B. Lilongwe
+    C. Khartoum
+    D. Porto-Novo
+
+29. What is the capital of Guinea-Bissau?
+    A. Bissau
+    B. Yamoussoukro
+    C. Praia
+    D. Djibouti
+
+30. What is the capital of Togo?
+    A. Antananarivo
+    B. Dakar
+    C. Lomé
+    D. Bissau
+
+31. What is the capital of Chad?
+    A. N'Djamena
+    B. Monrovia
+    C. Freetown
+    D. Djibouti
+
+32. What is the capital of Mauritania?
+    A. Mbabane
+    B. Libreville
+    C. Kigali
+    D. Nouakchott
+
+33. What is the capital of Nigeria?
+    A. Antananarivo
+    B. Gitega
+    C. Abuja
+    D. Maputo
+
+34. What is the capital of Niger?
+    A. Dodoma
+    B. Abuja
+    C. Niamey
+    D. Brazzaville
+
+35. What is the capital of Malawi?
+    A. Lilongwe
+    B. N'Djamena
+    C. Abuja
+    D. Nairobi
+
+36. What is the capital of Gabon?
+    A. Brazzaville
+    B. Libreville
+    C. Harare
+    D. Lilongwe
+
+37. What is the capital of Ghana?
+    A. Monrovia
+    B. Gaborone
+    C. Accra
+    D. Bamako
+
+38. What is the capital of Burkina Faso?
+    A. Ouagadougou
+    B. Gaborone
+    C. Monrovia
+    D. Porto-Novo
+
+39. What is the capital of Seychelles?
+    A. Maputo
+    B. Victoria
+    C. Windhoek
+    D. Lilongwe
+
+40. What is the capital of Comoros?
+    A. Freetown
+    B. Moroni
+    C. Algiers
+    D. Dakar
+
+41. What is the capital of Cabo Verde?
+    A. Praia
+    B. Abuja
+    C. N'Djamena
+    D. Port Louis
+
+42. What is the capital of Mozambique?
+    A. Kampala
+    B. Maputo
+    C. Yaounde
+    D. Windhoek
+
+43. What is the capital of Zimbabwe?
+    A. Khartoum
+    B. Harare
+    C. Abuja
+    D. Algiers
+
+44. What is the capital of Libya?
+    A. Monrovia
+    B. Tripoli
+    C. Juba
+    D. Ciudad de la Paz
+
+45. What is the capital of Djibouti?
+    A. Brazzaville
+    B. Djibouti
+    C. Gitega
+    D. Abuja
+
+46. What is the capital of Guinea?
+    A. Maseru
+    B. Kampala
+    C. Conakry
+    D. Porto-Novo
+
+47. What is the capital of Sao Tome and Principe?
+    A. Banjul
+    B. Gaborone
+    C. Kampala
+    D. São Tomé
+
+48. What is the capital of Rwanda?
+    A. Kigali
+    B. Yaounde
+    C. Port Louis
+    D. Banjul
+
+49. What is the capital of Gambia?
+    A. Gaborone
+    B. Ouagadougou
+    C. Banjul
+    D. Asmara
+
+50. What is the capital of Tunisia?
+    A. Tunis
+    B. Kinshasa
+    C. Moroni
+    D. Accra
+
+51. What is the capital of Tanzania?
+    A. Juba
+    B. Khartoum
+    C. Ouagadougou
+    D. Dodoma
+
+52. What is the capital of Sudan?
+    A. Khartoum
+    B. Bissau
+    C. Moroni
+    D. Luanda
+
+53. What is the capital of Eritrea?
+    A. São Tomé
+    B. Moroni
+    C. Lusaka
+    D. Asmara
+
+54. What is the capital of Cote d'Ivoire?
+    A. Maputo
+    B. Yamoussoukro
+    C. Lomé
+    D. Asmara
+
